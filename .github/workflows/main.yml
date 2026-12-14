@@ -2,7 +2,8 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "0 */12 * * *" # Runs exactly every 12 hours (at minute 0)
+    - cron: "45 23 * * *"
+      timezone: "Asia/Kathmandu"
   workflow_dispatch:
 
 jobs:
